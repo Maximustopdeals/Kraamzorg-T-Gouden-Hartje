@@ -20,11 +20,11 @@ export const site = {
     latitude: 52.3702,   // aanvullen met exacte coördinaten
     longitude: 5.2141,
   },
-  phone: "06-17060672",
-  phoneHref: "tel:+31617060672",
+  phone: "06-16062504",
+  phoneHref: "tel:+31616062504",
   email: "info@kraamzorg-tgoudenhartje.nl",
   whatsapp:
-    "https://wa.me/31617060672?text=Hallo,%20ik%20kom%20via%20jullie%20website%20en%20heb%20een%20vraag%20over%20kraamzorg.",
+    "https://wa.me/31616062504?text=Hallo,%20ik%20kom%20via%20jullie%20website%20en%20heb%20een%20vraag%20over%20kraamzorg.",
   hours: "maandag t/m vrijdag, 09:00 – 22:00 uur",
   kvk: "92065414",
   kckz: "217637",
