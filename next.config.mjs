@@ -1,6 +1,8 @@
 const nextConfig = {
   output: "export",
-  images: { unoptimized: true },
-  experimental: { optimizeCss: true },
+  images: {
+    unoptimized: true,
+  },
 };
+
 export default nextConfig;

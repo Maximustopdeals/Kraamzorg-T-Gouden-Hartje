@@ -177,12 +177,12 @@ export default function KraamzorgPage() {
       {/* NIEUWE SECTIE: Kraampakket */}
       <section className="section section--tint">
         <div className="container">
-          <div 
-            style={{ 
-              display: "grid", 
-              gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", 
-              gap: "3rem", 
-              alignItems: "center" 
+          <div
+            style={{
+              display: "grid",
+              gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))",
+              gap: "3rem",
+              alignItems: "center",
             }}
           >
             {/* Afbeelding */}
@@ -204,9 +204,9 @@ export default function KraamzorgPage() {
                 Alles voor een frisse en zorgeloze kraamperiode
               </h2>
               <p className="lead" style={{ marginBottom: "var(--sp-5)" }}>
-                De komst van je baby brengt al genoeg mooie drukte met zich mee. Met het complete <strong>Kraampakket van 't Gouden Hartje</strong> hoef je je geen zorgen te maken over losse boodschappen. Alle essentiële benodigdheden zijn overzichtelijk voor je verzameld.
+                De komst van je baby brengt al genoeg mooie drukte met zich mee. Met het complete <strong>Kraampakket van &apos;t Gouden Hartje</strong> hoef je je geen zorgen te maken over losse boodschappen. Alle essentiële benodigdheden zijn overzichtelijk voor je verzameld.
               </p>
-              
+
               <ul className="check-list" style={{ marginBottom: "var(--sp-6)" }}>
                 <li><IconCheck /><span>Inclusief matrasbeschermers en onderleggers</span></li>
                 <li><IconCheck /><span>Ruim voldoende kraamverbanden en wondkompressen</span></li>
